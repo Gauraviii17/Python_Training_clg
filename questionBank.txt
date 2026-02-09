@@ -1,0 +1,24 @@
+Which keyword is used to create a function in Python?- func - def - function - define - def
+What is the output of print(5 // 2)?- 2.5 - 3 - 2 - 2.0 - 2
+Which data type is immutable in Python?- list - set - dict - tuple - tuple
+Which function is used to get user input?- read() - scan() - input() - get() - input()
+What is the output of print(2 ** 4)?- 6 - 8 - 16 - 12 - 16
+Which keyword is used for decision making?- loop - if - check - decide - if
+Which of these is a Python loop?- for - repeat - loop - iterate - for
+What is the output of print(len("Python"))?- 5 - 6 - 7 - 8 - 6
+Which data type stores key-value pairs?- list - tuple - set - dict - dict
+What is the output of print(type(10))?- float - int - str - bool - int
+Which keyword is used to exit a loop?- stop - break - exit - end - break
+What is the output of print(10 % 3)?- 1 - 2 - 3 - 0 - 1
+Which keyword is used to skip an iteration?- pass - skip - continue - next - continue
+What is the output of print("Py" + "thon")?- Python - Py thon - Py+thon - Error - Python
+Which method converts string to lowercase?- lower() - small() - down() - low() - lower()
+Which data type does not allow duplicate values?- list - tuple - set - dict - set
+What is the output of print(bool(0))?- True - False - 0 - Error - False
+Which keyword is used to handle exceptions?- try - check - error - catch - try
+What is the output of print(3 > 2 and 2 > 1)?- True - False - Error - None - True
+Which function is used to display output?- echo() - show() - print() - display() - print()
+What is the output of print(list(range(3)))?- [1,2,3] - [0,1,2] - [0,1,2,3] - [1,2] - [0,1,2]
+Which keyword is used to define a class?- define - class - object - struct - class
+What is the output of print(type("Hello"))?- int - float - str - list - str
+Which operator is used for equality check?- = - == - === - != - ==
